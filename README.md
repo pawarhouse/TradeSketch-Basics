@@ -1,4 +1,4 @@
-![TradeSketch Basics: Draw your trading ideas on screen](docs/img/logo.png)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/logo-dark.png"><img src="docs/img/logo.png" alt="TradeSketch Basics: Draw your trading ideas on screen" width="581"></picture>
 
 # TradeSketch
 
