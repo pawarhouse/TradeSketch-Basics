@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --bg: #f3f5fa; --card: #fff; --text: #131c33; --soft: #56617c; --line: #d5dbe8; --blue: #2457d6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0c1326; --card: #141e37; --text: #e8edfa; --soft: #a3b0ce; --line: #33415f; --blue: #8fb0ff; } }
+* { box-sizing: border-box; } html { scroll-padding-top: 62px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Segoe UI", system-ui, sans-serif; }
+[data-app=extension] .w, [data-app=windows] .x { display: none !important; }
+.in { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+header { background: linear-gradient(120deg, #17357f, #0a1433); color: #fff; padding: 22px 0; } header .in { display: flex; align-items: center; gap: 16px; } header svg { width: 68px; height: 68px; display: block; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0; } h1 b { color: #4ade80; } header p { margin: 2px 0 0; color: #c3d0ee; }
+#edition { display: inline-block; vertical-align: 5px; font-size: 14px; line-height: 22px; padding: 0 10px; border-radius: 12px; background: #2b62ee; color: #fff; } #edition.gold { background: #f4c33f; color: #1a1405; }
+nav { position: sticky; top: 0; z-index: 2; background: var(--card); border-bottom: 1px solid var(--line); } nav .in { display: flex; flex-wrap: wrap; gap: 2px 18px; padding-top: 9px; padding-bottom: 9px; }
+a { color: var(--blue); } nav a { text-decoration: none; font-weight: 600; font-size: 14.5px; } nav a:hover { text-decoration: underline; }
+main { max-width: 980px; margin: 0 auto; padding: 18px 20px 30px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin-bottom: 18px; }
+h2 { font-size: 22px; margin: 0 0 8px; } h3 { font-size: 17px; margin: 14px 0 6px; } p { margin: 0 0 12px; } li { margin: 5px 0; } ol, ul { padding-left: 24px; margin: 6px 0 12px; }
+.tip { background: var(--bg); border-left: 4px solid var(--blue); border-radius: 6px; padding: 10px 14px; margin: 12px 0 0; }
+.pro { display: inline-block; vertical-align: 1px; background: #f4c33f; color: #1a1405; font-size: 11.5px; line-height: 18px; font-weight: 700; padding: 0 8px; border-radius: 9px; }
+kbd { font: 600 13px "Segoe UI", sans-serif; background: var(--bg); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 1px 7px; white-space: nowrap; }
+#cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.card { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; scroll-margin-top: 62px; } .card:target, .card.here { outline: 3px solid var(--blue); }
+.card canvas, .card .pic { display: block; width: 100%; height: 118px; background: #131722; } .pic { display: grid !important; place-items: center; color: #dbe3f6; } .pic svg { width: 52px; height: 52px; }
+.card div.t { padding: 10px 14px 12px; } .card h3 { margin: 0 0 3px; font-size: 16px; display: flex; align-items: center; gap: 8px; } .card h3 svg { width: 22px; height: 22px; flex: none; background: #111a30; color: #dbe3f6; border-radius: 6px; padding: 3px; box-sizing: content-box; } .card kbd { margin-left: auto; } .card p { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--soft); }
+#keyList { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 6px 30px; } #keyList div { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 5px; }
+details { border-top: 1px solid var(--line); padding: 9px 0; } summary { cursor: pointer; font-weight: 600; } details p { margin: 6px 0 2px; }
+#autoPic { width: 100%; border-radius: 10px; margin: 4px 0 8px; display: block; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; } .two > div { border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px; } .two .gold { border: 2px solid #f4c33f; }
+.scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; min-width: 520px; } th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); } th small { display: block; font-weight: 400; color: var(--soft); } td.best, th.best { background: #f4c33f22; }
+.buy { display: inline-block; background: #f4c33f; color: #1a1405; font-weight: 700; text-decoration: none; border-radius: 10px; padding: 10px 24px; }
+footer { text-align: center; color: var(--soft); font-size: 14px; padding: 0 20px 34px; }
