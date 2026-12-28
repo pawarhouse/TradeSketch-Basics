@@ -23,6 +23,7 @@ Draw on your charts, write notes, save pictures and record videos with your voic
 - Blackboard
 - Videos in 1080p and 4K
 - Automatic chart drawings: support and resistance, trendlines, candle patterns and Smart Money Concepts
+- Stick on Chart: your own drawings stay on their candles when you move or zoom the chart
 
 From ₹149 a month, or ₹5,999 once. [See all prices](https://tradesketch.in/#prices).
 
